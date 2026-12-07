@@ -1,5 +1,7 @@
 # Rover of the Hollow Moon
 
+[![make.fun](https://make.fun/badge/best-space-exploration-game-20261204-1200.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200) [![rank](https://make.fun/badge/best-space-exploration-game-20261204-1200/berkahmuse/space-exploration-1204-berkahmuse/rank.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200) [![reward](https://make.fun/badge/best-space-exploration-game-20261204-1200/berkahmuse/space-exploration-1204-berkahmuse/reward.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
+
 A side-view space exploration game for the browser. You drive a six-wheeled
 rover across the surface of a hollow moon under a giant ringed planet,
 sample five strange sites — singing crystals, ruined gates, geysers, a
